@@ -94,3 +94,5 @@ expo-env.d.ts
 .metro-cache
 
 .expo/
+/android
+/ios
